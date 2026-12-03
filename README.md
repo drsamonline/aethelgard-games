@@ -2,6 +2,12 @@
 
 # ⚔️ Aethelgard — Two Games
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="aethelgard-games — Two free Aethelgard browser games — a visual novel (The Books) and a role-playing game (Chronicles of Fate)." width="100%">
+</p>
+<!-- visual:end -->
+
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32)](LICENSE)
 
 **Two free browser games in one world — a visual novel and a fantasy RPG.**
