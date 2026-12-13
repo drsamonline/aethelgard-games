@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="aethelgard-games — Two free Aethelgard browser games — a visual novel (The Books) and a role-playing game (Chronicles of Fate)." width="100%">
+  <img src="assets/readme/card.svg" alt="aethelgard-games: Two free Aethelgard browser games - a visual novel (The Books) and a role-playing game (Chronicles of Fate)." width="100%">
 </p>
 <!-- visual:end -->
 
